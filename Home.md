@@ -8,7 +8,7 @@
 * Researcher Name Resolver ID: [1000000436833](https://nrid.nii.ac.jp/nrid/1000000436833/)
 
 ## Publications
-* List of Publications
+* [List of Publications](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/List-of-Publications)
 * Mendeley [Tatsuki Tsujimori](https://www.mendeley.com/profiles/tatsuki-tsujimori/)
 * GoogleScholar [Tatsuki Tsujimori](https://scholar.google.com/citations?user=0HUWtWoAAAAJ&hl)
 * ResearchGate [Tatsuki Tsujimori](https://www.researchgate.net/profile/Tatsuki_Tsujimori)
