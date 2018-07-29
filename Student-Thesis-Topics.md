@@ -1,4 +1,20 @@
-## 2017
+# Graduate Students
+## Doctoral Course/ Ph.D. Thesis
+### 2018 (FY2017)
+Ayano Sofiya Abdulkadir, 2018, Carbonate metasomatism of Neoproterozoic ophiolite of the East African Orogenic Belt: An integrated study of the Tulu Dimtu ultramafic body (Ethiopia) [東アフリカ造山帯新原生代オフィオライトの炭酸塩交代作用：トゥルデムトゥ超苦鉄質岩体（エチオピア）の総合研究]. 東北大学 博士論文(英文), 125 p.
 
-## 2016
+## Master Course/ Master Thesis
+### 2020 (FY2019)
+### 2019 (FY2018)
 
+# Undergraduate/ Bachelor Thesis
+### 2018 (FY2017)
+* 進士 優朱輝, 2018, エクロジャイト化を記録したプレート境界岩の広がりとその初期記録：蓮華変成帯の例. 東北大学 学士論文, 122 p.
+* 原 智美, 2018, In-situ Sr-Pb isotope geochemistry of lawsonite: A new method to investigate slab-fluids [ローソン石の局所Sr–Pb 同位体地球化学：スラブ起源流体を探る新手法]. 東北大学 学士論文(英文), 108 p.
+* 原田 夕希花, 2018, Reappraisal of upper amphibolite-facies rocks in blueschist belt: A case study of Franciscan Complex, California [藍閃変成帯に産する高度角閃岩相変成岩の再評価：北米フランシスカン帯の例]. 東北大学 学士論文(英文), 65 p.
+* 森 景子, 2018, Origin and metamorphic evolution of corundum-bearing ultrabasic rocks from the Paleoproterozoic Usagaran belt, Tanzania [タンザニア、古原生代ウサガラン帯の含コランダム超苦鉄質変成岩の起源と変成史]. 東北大学 学士論文(英文), 68 p.
+* 山田 千夏, 2018, Boron isotope study of forearc serpentinites: A case study from the Northern California Cordillera [前弧蛇紋岩のホウ素同位体の研究：北カリフォルニアの蛇紋岩体を例とし]. 東北大学 学士論文(英文), 72 p.
+
+### 2017 (FY2016)
+* 新堀 望, 2017, 大陸と海洋のリソスフェリックマントルの岩石学的比較研究：Helmstaedtモデルの検証: 東北大学 学士論文, 81 p.
+* 高橋 菜緒子, 2017, Geochemical study of P-type jadeitites (jadeite precipitates) from the New Idria serpentinite body, California [カリフォルニア州ニューイドリア蛇紋岩体産Ｐ型ひすい輝石岩の地球化学的研究]. 東北大学 学士論文(英文), 106 p.
