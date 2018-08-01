@@ -1,1 +1,1 @@
-List of Publications
+[List of Publications](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/List-of-Publications)
