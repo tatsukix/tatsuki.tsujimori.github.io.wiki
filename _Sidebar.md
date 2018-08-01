@@ -1,2 +1,2 @@
-[List of Publications](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/List-of-Publications)
-[Student Thesis Topics](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Student-Thesis-Topics)
+* [List of Publications](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/List-of-Publications)
+* [Student Thesis Topics](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Student-Thesis-Topics)
