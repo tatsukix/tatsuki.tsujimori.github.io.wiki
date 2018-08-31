@@ -11,6 +11,7 @@
 * [List of Publications](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/List-of-Publications)
 * Mendeley [Tatsuki Tsujimori](https://www.mendeley.com/profiles/tatsuki-tsujimori/)
 * GoogleScholar [Tatsuki Tsujimori](https://scholar.google.com/citations?user=0HUWtWoAAAAJ&hl)
+* Researchmap [辻森 樹](https://researchmap.jp/tatsukix/)
 * ResearchGate [Tatsuki Tsujimori](https://www.researchgate.net/profile/Tatsuki_Tsujimori)
 * KUDOS [Tatsuki Tsujimori](https://www.growkudos.com/profiles/53931)
 
