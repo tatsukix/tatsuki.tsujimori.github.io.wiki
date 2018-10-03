@@ -12,7 +12,7 @@
 * Mendeley [Tatsuki Tsujimori](https://www.mendeley.com/profiles/tatsuki-tsujimori/)
 * GoogleScholar [Tatsuki Tsujimori](https://scholar.google.com/citations?user=0HUWtWoAAAAJ&hl)
 * Researchmap [辻森 樹](https://researchmap.jp/tatsukix/)
-* Academia.edu [Tatsuki Tsujimori] (https://tohoku.academia.edu/tatsukix)
+* Academia.edu [Tatsuki Tsujimori](https://tohoku.academia.edu/tatsukix)
 * ResearchGate [Tatsuki Tsujimori](https://www.researchgate.net/profile/Tatsuki_Tsujimori)
 * KUDOS [Tatsuki Tsujimori](https://www.growkudos.com/profiles/53931)
 
