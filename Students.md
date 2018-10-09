@@ -38,6 +38,7 @@
 
 ##### 2018 (FY2017)
 - 進士 優朱輝, 2018, エクロジャイト化を記録したプレート境界岩の広がりとその初期記録：蓮華変成帯の例. 東北大学 学士論文, 122 p.
+  - 公益財団法人 山田育英会山田奨学金奨学生
 - 原 智美, 2018, In-situ Sr-Pb isotope geochemistry of lawsonite: A new method to investigate slab-fluids [ローソン石の局所Sr–Pb 同位体地球化学：スラブ起源流体を探る新手法]. 東北大学 学士論文(英文), 108 p.
 - 原田 夕希花, 2018, Reappraisal of upper amphibolite-facies rocks in blueschist belt: A case study of Franciscan Complex, California [藍閃変成帯に産する高度角閃岩相変成岩の再評価：北米フランシスカン帯の例]. 東北大学 学士論文(英文), 65 p.
 - 森 景子, 2018, Origin and metamorphic evolution of corundum-bearing ultrabasic rocks from the Paleoproterozoic Usagaran belt, Tanzania [タンザニア、古原生代ウサガラン帯の含コランダム超苦鉄質変成岩の起源と変成史]. 東北大学 学士論文(英文), 68 p.
