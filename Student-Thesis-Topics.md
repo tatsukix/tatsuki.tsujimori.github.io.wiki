@@ -11,7 +11,7 @@
 ##### 2020 (FY2019)
 - 進士 優朱輝, _in progress, hopefully_
 - 原 智美, _in progress, hopefully_
- -- 仙台ゾンタクラブ「東北大学大学院女子学生のための国際学会発表渡航支援事業」採択
+  - 仙台ゾンタクラブ「東北大学大学院女子学生のための国際学会発表渡航支援事業」採択
 - 森 景子, _in progress, hopefully_
 - 山田 千夏, _in progress, hopefully_
   - JpGU2018年大会 学生優秀発表賞受賞
