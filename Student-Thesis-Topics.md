@@ -11,6 +11,7 @@
 ##### 2020 (FY2019)
 - 進士 優朱輝, _in progress, hopefully_
 - 原 智美, _in progress, hopefully_
+  - [Hara _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.09.001)
   - 仙台ゾンタクラブ「東北大学大学院女子学生のための国際学会発表渡航支援事業」採択
 - 森 景子, _in progress, hopefully_
 - 山田 千夏, _in progress, hopefully_
@@ -20,6 +21,7 @@
 ##### 2019 (FY2018)
 - 新堀 望, _in progress, hopefully_
 - 高橋 菜緒子, _in progress, hopefully_
+  - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015); [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)
   - JpGU2017年大会 学生優秀発表賞受賞
   - [国際共同大学院 環境・地球科学プログラム(GP-EES)](http://gp-ees.tohoku.ac.jp)採用
 
@@ -34,7 +36,6 @@
 ##### 2018 (FY2017)
 - 進士 優朱輝, 2018, エクロジャイト化を記録したプレート境界岩の広がりとその初期記録：蓮華変成帯の例. 東北大学 学士論文, 122 p.
 - 原 智美, 2018, In-situ Sr-Pb isotope geochemistry of lawsonite: A new method to investigate slab-fluids [ローソン石の局所Sr–Pb 同位体地球化学：スラブ起源流体を探る新手法]. 東北大学 学士論文(英文), 108 p.
-  - [Hara _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.09.001)
 - 原田 夕希花, 2018, Reappraisal of upper amphibolite-facies rocks in blueschist belt: A case study of Franciscan Complex, California [藍閃変成帯に産する高度角閃岩相変成岩の再評価：北米フランシスカン帯の例]. 東北大学 学士論文(英文), 65 p.
 - 森 景子, 2018, Origin and metamorphic evolution of corundum-bearing ultrabasic rocks from the Paleoproterozoic Usagaran belt, Tanzania [タンザニア、古原生代ウサガラン帯の含コランダム超苦鉄質変成岩の起源と変成史]. 東北大学 学士論文(英文), 68 p.
 - 山田 千夏, 2018, Boron isotope study of forearc serpentinites: A case study from the Northern California Cordillera [前弧蛇紋岩のホウ素同位体の研究：北カリフォルニアの蛇紋岩体を例とし]. 東北大学 学士論文(英文), 72 p.
@@ -42,4 +43,3 @@
 ##### 2017 (FY2016)
 - 新堀 望, 2017, 大陸と海洋のリソスフェリックマントルの岩石学的比較研究：Helmstaedtモデルの検証: 東北大学 学士論文, 81 p.
 - 高橋 菜緒子, 2017, Geochemical study of P-type jadeitites (jadeite precipitates) from the New Idria serpentinite body, California [カリフォルニア州ニューイドリア蛇紋岩体産Ｐ型ひすい輝石岩の地球化学的研究]. 東北大学 学士論文(英文), 106 p.
-  - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015); [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)
