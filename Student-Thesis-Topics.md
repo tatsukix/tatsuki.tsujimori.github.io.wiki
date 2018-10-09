@@ -13,7 +13,7 @@
   - [公益財団法人吉田育英会「大学院生給与奨学金<ドクター21>」](https://www.ysf.or.jp/scholarship/visitor/internal/doctor21.php)奨学生
 - 原 智美, _in progress, hopefully_
   - [Hara _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.09.001)
-  - 仙台ゾンタクラブ「東北大学大学院女子学生のための国際学会発表渡航支援事業」採択
+  - [仙台Ｉゾンタクラブ](http://sendai1-zonta.org)「[東北大学大学院女子学生のための国際学会発表渡航支援事業](http://tumug.tohoku.ac.jp/next_generation/zonta/)」採択
 - 森 景子, _in progress, hopefully_
 - 山田 千夏, _in progress, hopefully_
   - JpGU2018年大会 学生優秀発表賞受賞
