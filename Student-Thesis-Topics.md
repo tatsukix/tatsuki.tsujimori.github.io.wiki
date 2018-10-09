@@ -10,6 +10,7 @@
 ### Master Course/ Master Thesis
 ##### 2020 (FY2019)
 - 進士 優朱輝, _in progress, hopefully_
+  - [公益財団法人吉田育英会「大学院生給与奨学金<ドクター21>」](https://www.ysf.or.jp/scholarship/visitor/internal/doctor21.php)奨学生
 - 原 智美, _in progress, hopefully_
   - [Hara _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.09.001)
   - 仙台ゾンタクラブ「東北大学大学院女子学生のための国際学会発表渡航支援事業」採択
