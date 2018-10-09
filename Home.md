@@ -15,9 +15,8 @@
   - Academia [Tatsuki Tsujimori](https://tohoku.academia.edu/tatsukix)
   - ResearchGate [Tatsuki Tsujimori](https://www.researchgate.net/profile/Tatsuki_Tsujimori)
   - KUDOS [Tatsuki Tsujimori](https://www.growkudos.com/profiles/53931)
-
-## Peer-review Credit
-* Publons [Tatsuki Tsujimori](https://publons.com/author/1082015/tatsuki-tsujimori)
+- Peer-review Credit
+  - Publons [Tatsuki Tsujimori](https://publons.com/author/1082015/tatsuki-tsujimori)
 
 ## Trainees (Postdoc Fellows, Graduate and Undergraduate Students)
 * [Postdocs](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Postdocs)
