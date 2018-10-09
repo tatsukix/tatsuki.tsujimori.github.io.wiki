@@ -30,7 +30,7 @@
 ##### 2019 (FY2018)
 - 古川 旦, _in progress, hopefully_
 - 掛札 真由, _in progress, hopefully_
-  - 東北大学自然科学系短期共同研究留学生留学プログラム[COLABS](http://www.insc.tohoku.ac.jp/japanese/studyabroad/graduate/colabs/)(ワークショップ型)採用
+  - 東北大学[自然科学系短期共同研究留学生留学プログラムCOLABS](http://www.insc.tohoku.ac.jp/japanese/studyabroad/graduate/colabs/)(ワークショップ型)採用
 - 松永 翔太, _in progress, hopefully_
 - 森田 敢, _in progress, hopefully_
 
