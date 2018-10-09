@@ -19,9 +19,6 @@
 ## Peer-review Credit
 * Publons [Tatsuki Tsujimori](https://publons.com/author/1082015/tatsuki-tsujimori)
 
-## Students Supervised
-* [Student Thesis Topics](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Student-Thesis-Topics)
-
-## Postdoctoral and Visiting Researchers
+## Trainees (Postdocs, graduate and undergraduate students)
 * [Postdocs](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Postdocs)
-* [Visiting fellows](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Visiting-Fellows)
+* [Students](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Students)
