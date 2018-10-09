@@ -19,6 +19,6 @@
 ## Peer-review Credit
 * Publons [Tatsuki Tsujimori](https://publons.com/author/1082015/tatsuki-tsujimori)
 
-## Trainees (Postdocs, graduate and undergraduate students)
+## Trainees (Postdoc Fellows, Graduate and Undergraduate Students)
 * [Postdocs](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Postdocs)
 * [Students](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Students)
