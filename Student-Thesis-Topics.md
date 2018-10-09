@@ -23,7 +23,7 @@
 - 高橋 菜緒子, _in progress, hopefully_
   - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015); [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)
   - JpGU2017年大会 学生優秀発表賞受賞
-  - [国際共同大学院 環境・地球科学プログラム(GP-EES)](http://gp-ees.tohoku.ac.jp)採用
+  - 東北大学[国際共同大学院 環境・地球科学プログラム(GP-EES)](http://gp-ees.tohoku.ac.jp)採用
 
 ## Undergraduate/ Bachelor Thesis
 ##### 2019 (FY2018)
