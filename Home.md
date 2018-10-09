@@ -21,3 +21,7 @@
 
 ## Students Supervised
 * [Student Thesis Topics](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Student-Thesis-Topics)
+
+## Postdoctoral and Visiting Researchers
+* [Postdocs](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Postdocs)
+* [Visiting fellows](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Visiting-Fellows)
