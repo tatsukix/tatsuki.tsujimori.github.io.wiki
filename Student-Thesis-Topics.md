@@ -33,7 +33,7 @@
 * 山田 千夏, 2018, Boron isotope study of forearc serpentinites: A case study from the Northern California Cordillera [前弧蛇紋岩のホウ素同位体の研究：北カリフォルニアの蛇紋岩体を例とし]. 東北大学 学士論文(英文), 72 p.
 
 ##### 2017 (FY2016)
-* 新堀 望, 2017, 大陸と海洋のリソスフェリックマントルの岩石学的比較研究：Helmstaedtモデルの検証: 東北大学 学士論文, 81 p.
-* 高橋 菜緒子, 2017, Geochemical study of P-type jadeitites (jadeite precipitates) from the New Idria serpentinite body, California [カリフォルニア州ニューイドリア蛇紋岩体産Ｐ型ひすい輝石岩の地球化学的研究]. 東北大学 学士論文(英文), 106 p.
- * [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015)
- * [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)
+- 新堀 望, 2017, 大陸と海洋のリソスフェリックマントルの岩石学的比較研究：Helmstaedtモデルの検証: 東北大学 学士論文, 81 p.
+- 高橋 菜緒子, 2017, Geochemical study of P-type jadeitites (jadeite precipitates) from the New Idria serpentinite body, California [カリフォルニア州ニューイドリア蛇紋岩体産Ｐ型ひすい輝石岩の地球化学的研究]. 東北大学 学士論文(英文), 106 p.
+  - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015)
+  - [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)
