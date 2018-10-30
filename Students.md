@@ -1,7 +1,7 @@
 ## Graduate Students
 ### Doctoral Course/ Ph.D. Thesis
 ###### 2021 (FY2020)
-- **Ganbat, Ariuntsetseg**, _in progress, hopefully_
+- **Ganbat, Ariuntsetseg**, _in progress_
 
 ###### 2018 (FY2017)
 - **Ayano Sofiya Abdulkadir**, 2018, Carbonate metasomatism of Neoproterozoic ophiolite of the East African Orogenic Belt: An integrated study of the Tulu Dimtu ultramafic body (Ethiopia) [東アフリカ造山帯新原生代オフィオライトの炭酸塩交代作用：トゥルデムトゥ超苦鉄質岩体（エチオピア）の総合研究]. 東北大学 博士論文(英文), 125 p.
@@ -9,32 +9,32 @@
 
 ### Master Course/ Master Thesis
 ##### 2020 (FY2019)
-- **進士 優朱輝**, _in progress, hopefully_
+- **進士 優朱輝**, _in progress_
   - [公益財団法人 吉田育英会「大学院生給与奨学金<マスター21>」](https://www.ysf.or.jp/scholarship/visitor/internal/master21.php)奨学生
-- [**原 智美**](https://orcid.org/0000-0002-7872-1751), _in progress, hopefully_
+- [**原 智美**](https://orcid.org/0000-0002-7872-1751), _in progress_
   - [Hara _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.09.001)
   - [仙台Ｉゾンタクラブ 東北大学大学院女子学生のための国際学会発表渡航支援事業](http://tumug.tohoku.ac.jp/next_generation/zonta/)採択
   - 公益信託 岩井久雄記念宮城奨学育英基金奨学生
-- **森 景子**, _in progress, hopefully_
-- **山田 千夏**, _in progress, hopefully_
+- **森 景子**, _in progress_
+- **山田 千夏**, _in progress_
   - [JpGU2018年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)
-- **Cruz Andrea Velasco-Barbieeh**, _in progress, hopefully_ 
+- **Cruz Andrea Velasco-Barbieeh**, _in progress_ 
 
 ##### 2019 (FY2018)
-- **新堀 希望**, _in progress, hopefully_
-- [**高橋 菜緒子**](https://orcid.org/0000-0002-3518-8934), _in progress, hopefully_
+- **新堀 希望**, _in progress_
+- [**高橋 菜緒子**](https://orcid.org/0000-0002-3518-8934), _in progress_
   - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015); [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)
   - [JpGU2017年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)
   - 東北大学[国際共同大学院 環境・地球科学プログラム(GP-EES)](http://gp-ees.tohoku.ac.jp)学生
 
 ## Undergraduate/ Bachelor Thesis
 ##### 2019 (FY2018)
-- **古川 旦**, _in progress, hopefully_
-- **掛札 真由**, _in progress, hopefully_
+- **古川 旦**, _in progress_
+- **掛札 真由**, _in progress_
   - 東北大学[自然科学系短期共同研究留学生留学プログラムCOLABS](http://www.insc.tohoku.ac.jp/japanese/studyabroad/graduate/colabs/)(ワークショップ型)採用
   - 公益信託 岩井久雄記念宮城奨学育英基金奨学生
-- **松永 翔太**, _in progress, hopefully_
-- **森田 敢**, _in progress, hopefully_
+- **松永 翔太**, _in progress_
+- **森田 敢**, _in progress_
 
 ##### 2018 (FY2017)
 - **進士 優朱輝**, 2018, エクロジャイト化を記録したプレート境界岩の広がりとその初期記録：蓮華変成帯の例. 東北大学 学士論文, 122 p.
