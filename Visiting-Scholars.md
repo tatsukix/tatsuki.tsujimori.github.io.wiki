@@ -1,3 +1,6 @@
+### Postdoctoral Fellows
+- [**Daniel Pastor-Galán**](https://danielpastorgalan.com), Ph.D., [ORCID](https://orcid.org/0000-0002-0226-2739), 09/2016-09/2018, _Supported by_ [JSPS Postdoctoral Fellowships for Research in Japan](https://www.jsps.go.jp/english/e-fellow/)
+
 ### Visiting Scholars
 - **Igor Sharygin**, Ph.D., [ORCID](https://orcid.org/0000-0002-2722-4958), VS Sobolev Institute of Geology and Mineralogy Siberian Branch Russian Academy of Sciences, 05/2017-07/2018, Visiting Professor of CNEAS
 - **Dmitriy Zedgenizov**, Ph.D., VS Sobolev Institute of Geology and Mineralogy Siberian Branch Russian Academy of Sciences, 01/2018-03/2018, Visiting Professor of CNEAS
