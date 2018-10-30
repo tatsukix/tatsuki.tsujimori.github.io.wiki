@@ -21,4 +21,4 @@
 ## Trainees and Visiting Scholars
 * [Students](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Students)
 * [Postdocs](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Postdocs)
-* [Postdocs and Visiting Scholars](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Postdocs-and-Visiting-Scholars)
+* [Postdocs and Visiting Scholars](https://github.com/tatsukix/tatsuki.tsujimori.github.io/wiki/Postdoc-and-Visiting-Scholars)
