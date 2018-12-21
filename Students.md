@@ -30,12 +30,12 @@
 
 ## Undergraduate/ Bachelor Thesis
 ##### 2019 (FY2018)
-- **Furukawa, Tan (古川 旦)**, _in progress_
-- **Kakefuda Mayu (掛札 真由)**, _in progress_
+- **Furukawa, Tan (古川 旦)**, _in progress_, New statistical evaluation method for detrital zircon geochronology [砕屑性ジルコン年代学の新しい統計学的評価方法]. 東北大学 学士論文(英文).
+- **Kakefuda Mayu (掛札 真由)**, _in progress_, Reappraisal of so-called ‘josephinite’: An integrated study of large Fe-Ni alloy in serpentinite [‘Josephinite’ 再訪：蛇紋岩に伴う粗粒Fe-Ni合金の総合研究]. 東北大学 学士論文(英文).
   - 東北大学[自然科学系短期共同研究留学生留学プログラムCOLABS](http://www.insc.tohoku.ac.jp/japanese/studyabroad/graduate/colabs/)(ワークショップ型)採用
   - 公益信託 岩井久雄記念宮城奨学育英基金奨学生
-- **Matsunaga, Shota (松永 翔太)**, _in progress_
-- **Morita, Isamu (森田 敢)**, _in progress_
+- **Matsunaga, Shota (松永 翔太)**, _in progress_, Early Paleozoic subduction-zone metamorphism in Japan: A geochronological reappraisal of the Kitomyo Schists [日本列島造山帯の初期沈み込み記録: 木頭名結晶片岩の年代学再訪]. 東北大学 学士論文(英文).
+- **Morita, Isamu (森田 敢)**, _in progress_, Eclogite-to-granulite transition in the Ufipa Complex (Tanzania): A window to decipher the timescale of collision-induced crustal thickening [タンザニア西部ウフィパ帯のエクロジャイト−グラニュライト相転移：大陸衝突帯の地殻厚化の時間スケールを探る]. 東北大学 学士論文(英文).
 
 ##### 2018 (FY2017)
 - **Yuzuki, Shinji (進士 優朱輝)**, 2018, エクロジャイト化を記録したプレート境界岩の広がりとその初期記録：蓮華変成帯の例. 東北大学 学士論文, 122 p.
