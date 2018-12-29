@@ -9,13 +9,15 @@
 
 ### Master Course/ Master Thesis
 ##### 2020 (FY2019)
-- **Shinji, Yuzuki (進士 優朱輝)**, _in progress_
-  - [公益財団法人 吉田育英会「大学院生給与奨学金<マスター21>」](https://www.ysf.or.jp/scholarship/visitor/internal/master21.php)奨学生
+- [**Shinji, Yuzuki (進士 優朱輝)**](https://orcid.org/0000-0002-6454-3392), _in progress_
+  - [公益財団法人 吉田育英会「大学院生給与奨学金<マスター21>」]
+(https://www.ysf.or.jp/scholarship/visitor/internal/master21.php)奨学生
+  - [平成30年度 勝山市ジオパーク学術研究等奨励補助金](https://www.city.katsuyama.fukui.jp/soshiki/11/1531.html)
 - [**Hara, Tomomi (原 智美)**](https://orcid.org/0000-0002-7872-1751), _in progress_
   - [Hara _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.09.001)
   - [仙台Ｉゾンタクラブ 東北大学大学院女子学生のための国際学会発表渡航支援事業](http://tumug.tohoku.ac.jp/next_generation/zonta/)採択
   - 公益信託 岩井久雄記念宮城奨学育英基金奨学生
-- **Mori, Keiko (森 景子)**, _in progress_
+- [**Mori, Keiko (森 景子)**](https://orcid.org/0000-0001-7593-1537), _in progress_
   - [Mori _et al_. (2018)](https://doi.org/10.2465/jmps.180713)
 - **Yamada, Chinatsu (山田 千夏)**, _in progress_
   - [JpGU2018年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)
