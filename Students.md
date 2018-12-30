@@ -4,7 +4,7 @@
 - **Ganbat, Ariuntsetseg**, _in progress_
 
 ###### 2018 (FY2017)
-- **Ayano, Sofiya Abdulkadir**, 2018, Carbonate metasomatism of Neoproterozoic ophiolite of the East African Orogenic Belt: An integrated study of the Tulu Dimtu ultramafic body (Ethiopia) [東アフリカ造山帯新原生代オフィオライトの炭酸塩交代作用：トゥルデムトゥ超苦鉄質岩体（エチオピア）の総合研究]. 東北大学 博士論文(英文), 125 p.
+- [**Ayano, Sofiya Abdulkadir**](https://orcid.org/0000-0002-3124-9680), 2018, Carbonate metasomatism of Neoproterozoic ophiolite of the East African Orogenic Belt: An integrated study of the Tulu Dimtu ultramafic body (Ethiopia) [東アフリカ造山帯新原生代オフィオライトの炭酸塩交代作用：トゥルデムトゥ超苦鉄質岩体（エチオピア）の総合研究]. 東北大学 博士論文(英文), 125 p.
   - [Sofiya _et al_. (2017)](http://dx.doi.org/10.1080/00206814.2016.1213142)📃
 
 ### Master Course/ Master Thesis
