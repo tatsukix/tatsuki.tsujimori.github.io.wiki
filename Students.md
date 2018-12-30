@@ -5,20 +5,20 @@
 
 ###### 2018 (FY2017)
 - **Ayano, Sofiya Abdulkadir**, 2018, Carbonate metasomatism of Neoproterozoic ophiolite of the East African Orogenic Belt: An integrated study of the Tulu Dimtu ultramafic body (Ethiopia) [東アフリカ造山帯新原生代オフィオライトの炭酸塩交代作用：トゥルデムトゥ超苦鉄質岩体（エチオピア）の総合研究]. 東北大学 博士論文(英文), 125 p.
-  - [Sofiya _et al_. (2017)](http://dx.doi.org/10.1080/00206814.2016.1213142)
+  - [Sofiya _et al_. (2017)](http://dx.doi.org/10.1080/00206814.2016.1213142)📃
 
 ### Master Course/ Master Thesis
 ##### 2020 (FY2019)
 - [**Shinji, Yuzuki (進士 優朱輝)**](https://orcid.org/0000-0002-6454-3392), _in progress_
-  - [Shinji and Tsujimori (2019)](http://dx.doi.org/10.2465/jmps.180706)
+  - [Shinji and Tsujimori (2019)](http://dx.doi.org/10.2465/jmps.180706)📃
   - [公益財団法人 吉田育英会「大学院生給与奨学金<マスター21>」](https://www.ysf.or.jp/scholarship/visitor/internal/master21.php)奨学生
   - [平成30年度 勝山市ジオパーク学術研究等奨励補助金](https://www.city.katsuyama.fukui.jp/soshiki/11/1531.html)
 - [**Hara, Tomomi (原 智美)**](https://orcid.org/0000-0002-7872-1751), _in progress_
-  - [Hara _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.09.001)
+  - [Hara _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.09.001)📃
   - [仙台Ｉゾンタクラブ 東北大学大学院女子学生のための国際学会発表渡航支援事業](http://tumug.tohoku.ac.jp/next_generation/zonta/)採択
   - 公益信託 岩井久雄記念宮城奨学育英基金奨学生
 - [**Mori, Keiko (森 景子)**](https://orcid.org/0000-0001-7593-1537), _in progress_
-  - [Mori _et al_. (2018)](https://doi.org/10.2465/jmps.180713)
+  - [Mori _et al_. (2018)](https://doi.org/10.2465/jmps.180713)📃
 - **Yamada, Chinatsu (山田 千夏)**, _in progress_
   - [JpGU2018年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)🏅
 - **Cruz Andrea Velasco-Barbieeh**, _in progress_ 
@@ -26,7 +26,7 @@
 ##### 2019 (FY2018)
 - **Shinbori, Nozomi (新堀 希望)**, An integrated study of sheared garnet peridotite xenoliths from Siberian kimberlite: Evidence for existence of slab fluids at the bottom of continental lithosphere [大陸リソスフェア最下部に存在したスラブ流体の証拠：シベリア産変形ざくろ石かんらん岩捕獲岩の総合研究]. 東北大学 修士論文(英文), 79 p.
 - [**Takahashi, Naoko (高橋 菜緒子)**](https://orcid.org/0000-0002-3518-8934), The role of trace water in mineral re-equilibration and the related solid-Earth processes: Experimental and analytical studies [鉱物の再平衡化と固体地球プロセスにおける微量の水の役割：実験岩石学的・分析化学的研究]. 東北大学 修士論文(英文), 159 p.
-  - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015); [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)
+  - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015)📃; [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)📃
   - [JpGU2017年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)🏅
   - 東北大学[国際共同大学院 環境・地球科学プログラム(GP-EES)](http://gp-ees.tohoku.ac.jp)学生
 
