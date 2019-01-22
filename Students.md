@@ -29,6 +29,7 @@
   - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015)📃; [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)📃
   - [JpGU2017年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)🏅
   - 東北大学[国際共同大学院 環境・地球科学プログラム(GP-EES)](http://gp-ees.tohoku.ac.jp)学生
+  - [日本学術振興会特別研究員](https://www.jsps.go.jp/j-pd/)DC1 採用内定
 
 ## Undergraduate/ Bachelor Thesis
 ##### 2019 (FY2018)
