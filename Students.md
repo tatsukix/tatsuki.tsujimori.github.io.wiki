@@ -24,20 +24,20 @@
 - **Cruz Andrea Velasco-Barbieeh**, _in progress_ 
 
 ##### 2019 (FY2018)
-- **Shinbori, Nozomi (新堀 希望)**, An integrated study of sheared garnet peridotite xenoliths from Siberian kimberlite: Evidence for existence of slab fluids at the bottom of continental lithosphere [大陸リソスフェア最下部に存在したスラブ流体の証拠：シベリア産変形ざくろ石かんらん岩捕獲岩の総合研究]. 東北大学 修士論文(英文), 79 p.
-- [**Takahashi, Naoko (高橋 菜緒子)**](https://orcid.org/0000-0002-3518-8934), The role of trace water in mineral re-equilibration and the related solid-Earth processes: Experimental and analytical studies [鉱物の再平衡化と固体地球プロセスにおける微量の水の役割：実験岩石学的・分析化学的研究]. 東北大学 修士論文(英文), 159 p.
+- **Shinbori, Nozomi (新堀 希望)**, 2019, An integrated study of sheared garnet peridotite xenoliths from Siberian kimberlite: Evidence for existence of slab fluids at the bottom of continental lithosphere [大陸リソスフェア最下部に存在したスラブ流体の証拠：シベリア産変形ざくろ石かんらん岩捕獲岩の総合研究]. 東北大学 修士論文(英文), 79 p.
+- [**Takahashi, Naoko (高橋 菜緒子)**](https://orcid.org/0000-0002-3518-8934), 2019, The role of trace water in mineral re-equilibration and the related solid-Earth processes: Experimental and analytical studies [鉱物の再平衡化と固体地球プロセスにおける微量の水の役割：実験岩石学的・分析化学的研究]. 東北大学 修士論文(英文), 159 p.
   - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015)📃; [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)📃
   - [JpGU2017年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)🏅
   - 東北大学[国際共同大学院 環境・地球科学プログラム(GP-EES)](http://gp-ees.tohoku.ac.jp)学生
 
 ## Undergraduate/ Bachelor Thesis
 ##### 2019 (FY2018)
-- **Furukawa, Tan (古川 旦)**, _in progress_, New statistical evaluation method for detrital zircon geochronology [砕屑性ジルコン年代学の新しい統計学的評価方法]. 東北大学 学士論文(英文).
-- **Kakefuda Mayu (掛札 真由)**, _in progress_, Reappraisal of so-called ‘josephinite’: An integrated study of large Fe-Ni alloy in serpentinite [‘Josephinite’ 再訪：蛇紋岩に伴う粗粒Fe-Ni合金の総合研究]. 東北大学 学士論文(英文).
+- **Furukawa, Tan (古川 旦)**, 2019, New statistical evaluation method for detrital zircon geochronology [砕屑性ジルコン年代学の新しい統計学的評価方法]. 東北大学 学士論文(英文), 118 p.
+- **Kakefuda Mayu (掛札 真由)**, 2019, Reappraisal of so-called ‘josephinite’: An integrated study of large Fe-Ni alloy in serpentinite [‘Josephinite’ 再訪：蛇紋岩に伴う粗粒Fe-Ni合金の総合研究]. 東北大学 学士論文(英文), 111 p.
   - 東北大学[自然科学系短期共同研究留学生留学プログラムCOLABS](http://www.insc.tohoku.ac.jp/japanese/studyabroad/graduate/colabs/)(ワークショップ型)採用
   - 公益信託 岩井久雄記念宮城奨学育英基金奨学生
-- **Matsunaga, Shota (松永 翔太)**, _in progress_, Early Paleozoic subduction-zone metamorphism in Japan: A geochronological reappraisal of the Kitomyo Schists [日本列島造山帯の初期沈み込み記録: 木頭名結晶片岩の年代学再訪]. 東北大学 学士論文(英文).
-- **Morita, Isamu (森田 敢)**, _in progress_, Eclogite-to-granulite transition in the Ufipa Complex (Tanzania): A window to decipher the timescale of collision-induced crustal thickening [タンザニア西部ウフィパ帯のエクロジャイト−グラニュライト相転移：大陸衝突帯の地殻厚化の時間スケールを探る]. 東北大学 学士論文(英文).
+- **Matsunaga, Shota (松永 翔太)**, 2019, Early Paleozoic subduction-zone metamorphism in Japan: A geochronological reappraisal of the Kitomyo Schists [日本列島造山帯の初期沈み込み記録: 木頭名結晶片岩の年代学再訪]. 東北大学 学士論文(英文), 77 p.
+- **Morita, Isamu (森田 敢)**, _in progress_, Eclogite-to-granulite transition in the Ufipa Complex (Tanzania): A window to decipher the timescale of collision-induced crustal thickening [タンザニア西部ウフィパ帯のエクロジャイト−グラニュライト相転移：大陸衝突帯の地殻厚化の時間スケールを探る]. 東北大学 学士論文(英文), 132 p.
 
 ##### 2018 (FY2017)
 - **Yuzuki, Shinji (進士 優朱輝)**, 2018, エクロジャイト化を記録したプレート境界岩の広がりとその初期記録：蓮華変成帯の例. 東北大学 学士論文, 122 p.
