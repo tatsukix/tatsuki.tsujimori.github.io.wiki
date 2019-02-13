@@ -19,7 +19,8 @@
   - 公益信託 岩井久雄記念宮城奨学育英基金奨学生
 - [**Mori, Keiko (森 景子)**](https://orcid.org/0000-0001-7593-1537), _in progress_
   - [Mori _et al_. (2018)](https://doi.org/10.2465/jmps.180713)📃
-- **Yamada, Chinatsu (山田 千夏)**, _in progress_
+- [**Yamada, Chinatsu (山田 千夏)**](https://orcid.org/0000-0002-5788-3575), _in progress_
+  - [Yamada _et al_. (2019)]📃
   - [JpGU2018年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)🏅
 - **Cruz Andrea Velasco-Barbieeh**, _in progress_ 
 
