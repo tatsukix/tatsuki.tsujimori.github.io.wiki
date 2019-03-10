@@ -10,7 +10,7 @@
 ### Master Course/ Master Thesis
 ##### 2020 (FY2019)
 - [**Shinji, Yuzuki (進士 優朱輝)**](https://orcid.org/0000-0002-6454-3392), _in progress_
-  - [Shinji and Tsujimori (2019)](http://dx.doi.org/10.2465/jmps.180706)📃
+  - [Shinji and Tsujimori (2019)](https://doi.org/10.2465/jmps.180716)📃
   - [公益財団法人 吉田育英会「大学院生給与奨学金<マスター21>」](https://www.ysf.or.jp/scholarship/visitor/internal/master21.php)奨学生
   - [平成30年度 勝山市ジオパーク学術研究等奨励補助金](https://www.city.katsuyama.fukui.jp/soshiki/11/1531.html)
 - [**Hara, Tomomi (原 智美)**](https://orcid.org/0000-0002-7872-1751), _in progress_
@@ -20,7 +20,7 @@
 - [**Mori, Keiko (森 景子)**](https://orcid.org/0000-0001-7593-1537), _in progress_
   - [Mori _et al_. (2018)](https://doi.org/10.2465/jmps.180713)📃
 - [**Yamada, Chinatsu (山田 千夏)**](https://orcid.org/0000-0002-5788-3575), _in progress_
-  - [Yamada _et al_. (2019)]📃
+  - [Yamada _et al_. (2019)](https://doi.org/10.1016/j.lithos.2019.02.004)📃
   - [JpGU2018年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)🏅
 - **Cruz Andrea Velasco-Barbieeh**, _in progress_ 
 
