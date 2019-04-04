@@ -48,7 +48,7 @@
 - **Yamadera, Shingo (山寺 晋悟)**, _in progress_
 
 ##### 2019 (FY2018)
-- **Furukawa, Tan (古川 旦)**, 2019, New statistical evaluation method for detrital zircon geochronology [砕屑性ジルコン年代学の新しい統計学的評価方法]. 東北大学 学士論文(英文), 118 p.
+- **Furukawa, Tan (古川 旦)**, 2019, New statistical evaluation method for detrital zircon geochronology [砕屑性ジルコン年代学の新しい統計学的評価方法]. 東北大学 学士論文(英文), 141 p.
 - **Kakefuda Mayu (掛札 真由)**, 2019, Reappraisal of so-called ‘josephinite’: An integrated study of large Fe-Ni alloy in serpentinite [‘Josephinite’ 再訪：蛇紋岩に伴う粗粒Fe-Ni合金の総合研究]. 東北大学 学士論文(英文), 111 p.
   - 東北大学[自然科学系短期共同研究留学生留学プログラムCOLABS](http://www.insc.tohoku.ac.jp/japanese/studyabroad/graduate/colabs/)(ワークショップ型)採用
   - 公益信託 岩井久雄記念宮城奨学育英基金奨学生
