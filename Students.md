@@ -1,13 +1,22 @@
 ## Graduate Students
 ### Doctoral Course/ Ph.D. Thesis
-###### 2021 (FY2020)
+###### 2022 (FY2021)
 - **Ganbat, Ariuntsetseg**, _in progress_
+- [**Takahashi, Naoko (高橋 菜緒子)**](https://orcid.org/0000-0002-3518-8934), _in progress_
+  - 東北大学[国際共同大学院 環境・地球科学プログラム(GP-EES)](http://gp-ees.tohoku.ac.jp)学生
+  - [日本学術振興会特別研究員](https://www.jsps.go.jp/j-pd/)DC1
 
 ###### 2018 (FY2017)
 - [**Ayano, Sofiya Abdulkadir**](https://orcid.org/0000-0002-3124-9680), 2018, Carbonate metasomatism of Neoproterozoic ophiolite of the East African Orogenic Belt: An integrated study of the Tulu Dimtu ultramafic body (Ethiopia) [東アフリカ造山帯新原生代オフィオライトの炭酸塩交代作用：トゥルデムトゥ超苦鉄質岩体（エチオピア）の総合研究]. 東北大学 博士論文(英文), 125 p.
   - [Sofiya _et al_. (2017)](http://dx.doi.org/10.1080/00206814.2016.1213142)📃
 
 ### Master Course/ Master Thesis
+##### 2021 (FY2010)
+- **Kakefuda Mayu (掛札 真由)**, _in progress_
+- **Matsunaga, Shota (松永 翔太)**, _in progress_
+- **Morita, Isamu (森田 敢)**, _in progress_
+- **Cruz Andrea Velasco-Barbieeh**, _in progress_ 
+
 ##### 2020 (FY2019)
 - [**Shinji, Yuzuki (進士 優朱輝)**](https://orcid.org/0000-0002-6454-3392), _in progress_
   - [Shinji and Tsujimori (2019)](https://doi.org/10.2465/jmps.180716)📃
@@ -22,7 +31,6 @@
 - [**Yamada, Chinatsu (山田 千夏)**](https://orcid.org/0000-0002-5788-3575), _in progress_
   - [Yamada _et al_. (2019)](https://doi.org/10.1016/j.lithos.2019.02.004)📃
   - [JpGU2018年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)🏅
-- **Cruz Andrea Velasco-Barbieeh**, _in progress_ 
 
 ##### 2019 (FY2018)
 - **Shinbori, Nozomi (新堀 希望)**, 2019, An integrated study of sheared garnet peridotite xenoliths from Siberian kimberlite: Evidence for existence of slab fluids at the bottom of continental lithosphere [大陸リソスフェア最下部に存在したスラブ流体の証拠：シベリア産変形ざくろ石かんらん岩捕獲岩の総合研究]. 東北大学 修士論文(英文), 79 p.
@@ -30,9 +38,15 @@
   - [Takahashi _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.08.015)📃; [Takahashi _et al_. (2017)](http://dx.doi.org/10.2465/jmps.170403)📃
   - [JpGU2017年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)🏅
   - 東北大学[国際共同大学院 環境・地球科学プログラム(GP-EES)](http://gp-ees.tohoku.ac.jp)学生
-  - [日本学術振興会特別研究員](https://www.jsps.go.jp/j-pd/)DC1 採用内定
 
 ## Undergraduate/ Bachelor Thesis
+##### 2020 (FY2019)
+- **Komata, Toshiaki (古俣 利明)**, _in progress_
+- **Harada, Hironobu (原田 浩伸)**, _in progress_
+- **Fukuhara, Shunsuke (福原 春輔)**, _in progress_
+- **Fukushimawa, Ryo (福島 諒)**, _in progress_
+- **Yamadera, Shingo (山寺 晋悟)**, _in progress_
+
 ##### 2019 (FY2018)
 - **Furukawa, Tan (古川 旦)**, 2019, New statistical evaluation method for detrital zircon geochronology [砕屑性ジルコン年代学の新しい統計学的評価方法]. 東北大学 学士論文(英文), 118 p.
 - **Kakefuda Mayu (掛札 真由)**, 2019, Reappraisal of so-called ‘josephinite’: An integrated study of large Fe-Ni alloy in serpentinite [‘Josephinite’ 再訪：蛇紋岩に伴う粗粒Fe-Ni合金の総合研究]. 東北大学 学士論文(英文), 111 p.
