@@ -1,5 +1,5 @@
 * Safonova I., Savinskiya I., Perfilova A., Gurova A., Maruyama S., **Tsujimori T.**, 2020, The Itmurundy Pacific-type orogenic belt in northern Balkhash, central Kazakhstan: Revisited plus first U-Pb age, geochemical and Nd isotope data from igneous rocks. Gondwana Research, v. 79, p. 49-69, https://doi.org/10.1016/j.gr.2019.09.004.
-* Kano A., **Tsujimori T.**, 2020, Greetings from the new Editors‐in‐Chief. Island Arc, v. 29, doi:10.1111/iar.12335.
+* Kano A., **Tsujimori T.**, 2020, Greetings from the new Editors‐in‐Chief. Island Arc, v. 29, https://doi.org/10.1111/iar.12335.
 * Yamada C., **Tsujimori T.**, Chang Q., Kimura J.-I., 2019, Boron isotope compositions of antigorite-grade serpentinites in the Itoigawa-Omi area of the Hida-Gaien Belt, Japan. Journal of Mineralogical and Petrological Sciences, v. 114, https://doi.org/10.2465/jmps.190726.
 * Yamada C., **Tsujimori T.**, Chang Q., Kimura J.-I., 2019, Boron isotope variations of Franciscan serpentinites, northern California. Lithos, v. 334-335, p. 180-189, https://doi.org/10.1016/j.lithos.2019.02.004.
 * Shinji Y., **Tsujimori T.**, Kawamoto T., 2019, Two groups of fluid inclusions in the Yunotani eclogite from the Hida-Gaien Belt: Implications for changes of fluid salinity during exhumation. Journal of Mineralogical and Petrological Sciences, v. 114, https://doi.org/10.2465/jmps.190729.
