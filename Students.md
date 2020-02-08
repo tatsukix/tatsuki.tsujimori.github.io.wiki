@@ -14,6 +14,7 @@
 ### Master Course/ Master Thesis
 ##### 2021 (FY2010)
 - **Kakefuda Mayu (掛札 真由)**, _in progress_
+  - [Kakefuda et al. (2020)](https://doi.org/10.2465/jmps.190731a)📃
   - [仙台Ｉゾンタクラブ 東北大学大学院女子学生のための国際学会発表渡航支援事業](http://tumug.tohoku.ac.jp/next_generation/zonta/)採択
 - **Matsunaga, Shota (松永 翔太)**, _in progress_
 - **Morita, Isamu (森田 敢)**, _in progress_
