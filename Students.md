@@ -19,17 +19,17 @@
 - **Morita, Isamu (森田 敢)**, _in progress_
 
 ##### 2020 (FY2019)
-- [**Shinji, Yuzuki (進士 優朱輝)**](https://orcid.org/0000-0002-6454-3392), 2020, Tracking fluids in exhumed subduction complex: An integrated study of the Omi Schist of the Hida-Gaien Belt, Japan [上昇した沈み込み変成帯の流体活動の記録の追跡：飛騨外縁帯青海変成岩の総合研究]. 東北大学 修士論文(英文), xx p.
+- [**Shinji, Yuzuki (進士 優朱輝)**](https://orcid.org/0000-0002-6454-3392), 2020, Tracking fluids in exhumed subduction complex: An integrated study of the Omi Schist of the Hida-Gaien Belt, Japan [上昇した沈み込み変成帯の流体活動の記録の追跡：飛騨外縁帯青海変成岩の総合研究]. 東北大学 修士論文(英文), 133 p.
   - [Shinji and Tsujimori (2019)](https://doi.org/10.2465/jmps.180716)📃; [Shinji _et al_. (2019)](https://doi.org/10.2465/jmps.190727)📃 
   - [公益財団法人 吉田育英会「大学院生給与奨学金<マスター21>」](https://www.ysf.or.jp/scholarship/visitor/internal/master21.php)奨学生
   - [平成30年度 勝山市ジオパーク学術研究等奨励補助金](https://www.city.katsuyama.fukui.jp/soshiki/11/1531.html)
-- [**Hara, Tomomi (原 智美)**](https://orcid.org/0000-0002-7872-1751), 2020, In-situ geochemical studies of hydrous Ca-Al silicate minerals and Ca-phosphate in HP-LT metamorphic belts [低温高圧変成帯産の含水Ca-Al珪酸塩鉱物及びCa燐酸塩鉱物の局所分析にもとづく地球化学]. 東北大学 修士論文(英文), xx p.
+- [**Hara, Tomomi (原 智美)**](https://orcid.org/0000-0002-7872-1751), 2020, In-situ geochemical studies of hydrous Ca-Al silicate minerals and Ca-phosphate in HP-LT metamorphic belts [低温高圧変成帯産の含水Ca-Al珪酸塩鉱物及びCa燐酸塩鉱物の局所分析にもとづく地球化学]. 東北大学 修士論文(英文), 211 p.
   - [Hara _et al_. (2018)](http://dx.doi.org/10.1016/j.lithos.2018.09.001)📃; [Hara _et al_. (2019)](https://doi.org/10.2465/jmps.190729)📃 
   - [仙台Ｉゾンタクラブ 東北大学大学院女子学生のための国際学会発表渡航支援事業](http://tumug.tohoku.ac.jp/next_generation/zonta/)採択
   - 公益信託 岩井久雄記念宮城奨学育英基金奨学生
-- [**Mori, Keiko (森 景子)**](https://orcid.org/0000-0001-7593-1537), 2020, Petrologic study of talc- and kyanite-bearing ultrabasic rocks from the Paleoproterozoic Usagaran Belt, Tanzania [タンザニア、古原生代ウサガラン帯の滑石＋藍晶石を含む超塩基性変成岩の岩石学的研究]. 東北大学 修士論文(英文), xx p.
+- [**Mori, Keiko (森 景子)**](https://orcid.org/0000-0001-7593-1537), 2020, Petrologic study of talc- and kyanite-bearing ultrabasic rocks from the Paleoproterozoic Usagaran Belt, Tanzania [タンザニア、古原生代ウサガラン帯の滑石＋藍晶石を含む超塩基性変成岩の岩石学的研究]. 東北大学 修士論文(英文), 160 p.
   - [Mori _et al_. (2018)](https://doi.org/10.2465/jmps.180713)📃
-- [**Yamada, Chinatsu (山田 千夏)**](https://orcid.org/0000-0002-5788-3575), 2020, Boron isotope systematics of orogenic serpentinites [造山帯に産する蛇紋岩のホウ素同位体のシステマティクス. 東北大学 修士論文(英文), xx p.
+- [**Yamada, Chinatsu (山田 千夏)**](https://orcid.org/0000-0002-5788-3575), 2020, Boron isotope systematics of orogenic serpentinites [造山帯に産する蛇紋岩のホウ素同位体のシステマティクス. 東北大学 修士論文(英文), 155 p.
   - [Yamada _et al_. (2019a)](https://doi.org/10.1016/j.lithos.2019.02.004)📃; [Yamada _et al_. (2019b)](https://doi.org/10.2465/jmps.190726)📃
   - [JpGU2018年大会 学生優秀発表賞受賞](http://www.jpgu.org/studentaward/)🏅
 
@@ -42,11 +42,11 @@
 
 ## Undergraduate/ Bachelor Thesis
 ##### 2020 (FY2019)
-- **Komata, Toshiaki (古俣 利明)**, 2020, Stable isotope study of carbonate rock associated with antigorite serpentinite: O-C isotope characterization of a textually zoned calcite rock from the Omi serpentinite mélange, Japan [蛇紋岩に伴う炭酸塩岩の安定同位体地球化学：青海地域の累帯組織を示す方解石岩の酸素・炭素同位体組成キャラクタリゼーション]. 東北大学 学士論文(英文), xx p. 
-- **Harada, Hironobu (原田 浩伸)**, 2020, Mass transport during interaction of marble with crustal rocks in a collisional orogen: C-O-Sr-Pb isotope study of drill core samples from the Hida Belt, Japan [衝突型造山帯における大理石-地殻構成岩石相互作用に伴う物質移動：飛騨帯掘削コア試料のC-O-Sr-Pb同位体研究]. 東北大学 学士論文(英文), xx p. 
-- **Fukushimawa, Ryo (福島 諒)**, 2020, An integrated study of prograde-zoned garnets from eclogites: Reappraisal of omphacite antiphase domain geospeedometry and new insights in fluid-induced metamorphic crystal growths [エクロジャイトの昇温組成累帯ざくろ石の総合研究：オンファス輝石逆位相領域速度計の再評価と変成鉱物成長に関する新知見]. 東北大学 学士論文(英文), xx p.
-- **Fukuhara, Shunsuke (福原 春輔)**, 2020, etrologic study of Siberian high-pressure granulite xenoliths: Implication for cooling history of the lowermost cratonic crust [シベリア産高圧グラニュライト捕獲岩の岩石学的研究：安定陸塊最下部地殻の冷却史について]. 東北大学 学士論文(英文). 
-- **Yamadera, Shingo (山寺 晋悟)**, 2020, Petrologic study of garnet amphibolite associated with staurolite-bearing pelitic schist in the Unazuki Belt, Japan [飛騨山地宇奈月帯の含十字石泥質片岩に伴うざくろ石角閃岩の岩石学的研究]. 東北大学 学士論文(英文), xx p.
+- **Komata, Toshiaki (古俣 利明)**, 2020, Stable isotope study of carbonate rock associated with antigorite serpentinite: O-C isotope characterization of a textually zoned calcite rock from the Omi serpentinite mélange, Japan [蛇紋岩に伴う炭酸塩岩の安定同位体地球化学：青海地域の累帯組織を示す方解石岩の酸素・炭素同位体組成キャラクタリゼーション]. 東北大学 学士論文(英文), 93 p. 
+- **Harada, Hironobu (原田 浩伸)**, 2020, Mass transport during interaction of marble with crustal rocks in a collisional orogen: C-O-Sr-Pb isotope study of drill core samples from the Hida Belt, Japan [衝突型造山帯における大理石-地殻構成岩石相互作用に伴う物質移動：飛騨帯掘削コア試料のC-O-Sr-Pb同位体研究]. 東北大学 学士論文(英文), 271 p. 
+- **Fukushimawa, Ryo (福島 諒)**, 2020, An integrated study of prograde-zoned garnets from eclogites: Reappraisal of omphacite antiphase domain geospeedometry and new insights in fluid-induced metamorphic crystal growths [エクロジャイトの昇温組成累帯ざくろ石の総合研究：オンファス輝石逆位相領域速度計の再評価と変成鉱物成長に関する新知見]. 東北大学 学士論文(英文), 168 p.
+- **Fukuhara, Shunsuke (福原 春輔)**, 2020, etrologic study of Siberian high-pressure granulite xenoliths: Implication for cooling history of the lowermost cratonic crust [シベリア産高圧グラニュライト捕獲岩の岩石学的研究：安定陸塊最下部地殻の冷却史について]. 東北大学 学士論文(英文), 94 p.
+- **Yamadera, Shingo (山寺 晋悟)**, 2020, Petrologic study of garnet amphibolite associated with staurolite-bearing pelitic schist in the Unazuki Belt, Japan [飛騨山地宇奈月帯の含十字石泥質片岩に伴うざくろ石角閃岩の岩石学的研究]. 東北大学 学士論文(英文), 96 p.
 
 ##### 2019 (FY2018)
 - **Furukawa, Tan (古川 旦)**, 2019, New statistical evaluation method for detrital zircon geochronology [砕屑性ジルコン年代学の新しい統計学的評価方法]. 東北大学 学士論文(英文), 141 p.
